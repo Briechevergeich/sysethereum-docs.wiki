@@ -1,0 +1,1 @@
+Multiple statistical comparisons of constructive optimized computer algorithm s that can be used to provide statistically accurate probabilities of a desired quality being present or future projects given the identified characteristics of an individual syscoin/sysethereum or group of syscoins/sysethereums
